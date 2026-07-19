@@ -1,0 +1,42 @@
+[
+  {
+    "sport":"Cricket",
+    "fact":"The first official Test cricket match was played in 1877 between Australia and England."
+  },
+  {
+    "sport":"Cricket",
+    "fact":"India won the 1983 Cricket World Cup under Kapil Dev."
+  },
+  {
+    "sport":"Football",
+    "fact":"The FIFA World Cup was first held in Uruguay in 1930."
+  },
+  {
+    "sport":"Football",
+    "fact":"Argentina won the FIFA World Cup in 2022."
+  },
+  {
+    "sport":"Football",
+    "fact":"Lionel Messi has won eight Ballon d'Or awards."
+  },
+  {
+    "sport":"Badminton",
+    "fact":"PV Sindhu won the 2019 BWF World Championship."
+  },
+  {
+    "sport":"Badminton",
+    "fact":"The Thomas Cup is the men's world team championship."
+  },
+  {
+    "sport":"Tennis",
+    "fact":"Roger Federer has won 20 Grand Slam singles titles."
+  },
+  {
+    "sport":"Tennis",
+    "fact":"Wimbledon is the oldest tennis tournament."
+  },
+  {
+    "sport":"Hockey",
+    "fact":"India has won eight Olympic gold medals in field hockey."
+  }
+]
