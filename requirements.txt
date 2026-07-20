@@ -1,5 +1,7 @@
-chromadb
-ddgs
 streamlit
-ollama
+chromadb
+duckduckgo-search
+ddgs
+groq
 python-dotenv
+pydantic
