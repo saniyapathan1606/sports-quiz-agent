@@ -600,10 +600,10 @@ def render_header():
     st.markdown(
         """
         <div class="badge-row fade-in">
-            <span class="tech-badge">🧠 ChromaDB</span>
-            <span class="tech-badge">🔎 DuckDuckGo</span>
-            <span class="tech-badge">🦙 Ollama</span>
-            <span class="tech-badge">⚡ Streamlit</span>
+            <span class="tech-badge">ChromaDB</span>
+            <span class="tech-badge">DuckDuckGo</span>
+            <span class="tech-badge">Groq</span>
+            <span class="tech-badge">Streamlit</span>
         </div>
         """,
         unsafe_allow_html=True,
