@@ -1,23 +1,20 @@
 from ddgs import DDGS
 
 
-def get_live_news(sport, max_results=3):
+def get_live_news(sport):
+
     query = f"{sport} latest news"
 
-    try:
-        with DDGS() as ddgs:
-            results = list(ddgs.text(query, max_results=max_results))
+    with DDGS() as ddgs:
 
-        if not results:
-            return "No news found."
+        results = list(ddgs.text(query, max_results=5))
 
-        news = []
-        for result in results:
-            title = result.get("title", "")
-            body = result.get("body", "")
-            news.append(f"{title}\n{body}")
+    news = []
 
-        return "\n\n".join(news)
+    for item in results:
+        title = item.get("title", "")
+        body = item.get("body", "")
 
-    except Exception as e:
-        return f"Search Error: {e}"
+        news.append(f"{title}\n{body}")
+
+    return "\n\n".join(news)

@@ -6,11 +6,19 @@ quiz = generate_quiz(
     num_questions=3
 )
 
+# Convert dict values to a list if needed
+if isinstance(quiz, dict):
+    quiz = list(quiz.values())
+
 for i, q in enumerate(quiz, 1):
-    print(f"\nQuestion {i}")
+
+    print("=" * 60)
+    print(f"Question {i}")
     print(q["question"])
+
+    print("\nOptions:")
 
     for option in q["options"]:
         print("-", option)
 
-    print("Answer:", q["answer"])
+    print("\nAnswer:", q["answer"])
